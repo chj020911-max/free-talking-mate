@@ -1,0 +1,1 @@
+{"description":"프리토킹 메이트 — AI 영어 회화·복습 앱","engines":{"node":">=18"},"name":"free-talking-mate","private":true,"scripts":{"start":"node server.mjs","test":"node --test test/tutor.test.mjs"},"type":"module","version":"1.0.0"}
